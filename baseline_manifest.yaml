@@ -1,6 +1,6 @@
 # Frozen baseline contract — Milestone C-M1. Do NOT edit by hand after the freeze.
 team_name: DoAnhThu-2A202603815
-frozen_at: '2026-12-04T17:16:26+07:00'
+frozen_at: '2026-12-04T19:14:21+07:00'
 benchmark:
   name: tau2-bench-retail
   version: 0.3.1
@@ -24,7 +24,7 @@ benchmark:
     reason: Checker-Bug
 harness:
   name: team
-  git_commit_sha: ca5b23b3c723961a8dce6d33b1d19669c410f619
+  git_commit_sha: b93c42d24bf3b67772f1f02ed37ba5012e63f51b
   sha_source: git
   dirty: false
   release_sha: 3f9d2c61b8a0e47d5c1f92b6e0a84d7c3b5e1f28

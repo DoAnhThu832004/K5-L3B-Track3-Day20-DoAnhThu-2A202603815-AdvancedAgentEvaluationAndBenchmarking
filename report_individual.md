@@ -1,6 +1,6 @@
 # Report C-M1 — DoAnhThu-2A202603815
 
-Frozen at `2026-12-04T17:16:26+07:00` · benchmark `tau2-bench-retail` @ `7c1e4b9a2f05` · harness `ca5b23b3c723` (git, dirty=False)
+Frozen at `2026-12-04T19:14:21+07:00` · benchmark `tau2-bench-retail` @ `7c1e4b9a2f05` · harness `b93c42d24bf3` (git, dirty=False)
 
 ## 0. Pre-flight
 - Benchmark pin verified: **True** (tree `f41886b8be0205b2…`)
